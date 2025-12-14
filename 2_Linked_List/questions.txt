@@ -1,0 +1,94 @@
+✅ BASIC LINKED LIST – LeetCode
+
+Perfect to build fundamentals.
+
+1. Linked List Basics
+
+206. Reverse Linked List
+
+141. Linked List Cycle
+
+876. Middle of the Linked List
+
+237. Delete Node in a Linked List
+
+21. Merge Two Sorted Lists
+
+83. Remove Duplicates from Sorted List
+
+203. Remove Linked List Elements
+
+2. Insert / Delete / Traverse
+
+(Concepts tested indirectly in easier problems)
+
+1290. Convert Binary Number in a Linked List to Integer
+
+160. Intersection of Two Linked Lists
+
+🔶 INTERMEDIATE LEVEL – LeetCode
+
+Covers two-pointer patterns, cycle detection, recursion, merging, and palindrome.
+
+3. Two-Pointer & Cycle Problems
+
+142. Linked List Cycle II (detect start of loop)
+
+19. Remove Nth Node From End
+
+2. Add Two Numbers
+
+24. Swap Nodes in Pairs
+
+234. Palindrome Linked List
+
+4. Merge, Design, Dummy Nodes
+
+82. Remove Duplicates from Sorted List II
+
+148. Sort List (Merge sort on LL)
+
+61. Rotate List
+
+86. Partition List
+
+🔥 ADVANCED LEVEL – LeetCode
+
+More complex pointer manipulation, recursion, grouping, random pointers, multilevel LL.
+
+5. Hard Pointer Manipulations
+
+25. Reverse Nodes in k-Group
+
+92. Reverse Linked List II (reverse sublist)
+
+6. Random Pointer & Deep Copy
+
+138. Copy List with Random Pointer (cloning complex LL)
+
+7. Reorder, Multilevel, Complex Structures
+
+143. Reorder List
+
+430. Flatten a Multilevel Doubly Linked List
+
+8. Advanced Merging / Priority Queue
+
+23. Merge k Sorted Lists
+
+9. Advanced Design
+
+146. LRU Cache
+(Uses doubly linked list + hashmap)
+
+🧠 BONUS – LINKED LIST ADJACENT PROBLEMS
+
+(Useful for mastering two-pointer patterns)
+
+328. Odd Even Linked List
+
+147. Insertion Sort List
+
+109. Convert Sorted List to Binary Search Tree
+
+369. Plus One Linked List

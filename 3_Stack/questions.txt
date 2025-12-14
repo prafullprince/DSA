@@ -1,0 +1,100 @@
+✅ BASIC STACK – LeetCode
+
+Great for beginners learning stack operations.
+
+Fundamentals
+
+20. Valid Parentheses
+
+155. Min Stack
+
+225. Implement Stack using Queues
+
+232. Implement Queue using Stacks
+
+844. Backspace String Compare
+
+682. Baseball Game
+
+Simple Stack Applications
+
+1021. Remove Outermost Parentheses
+
+1047. Remove All Adjacent Duplicates in String
+
+150. Evaluate Reverse Polish Notation
+
+🔶 INTERMEDIATE STACK – LeetCode
+
+Covers monotonic stacks, expression evaluation, and more complex patterns.
+
+Monotonic Stack (Most Important Category)
+
+739. Daily Temperatures
+
+496. Next Greater Element I
+
+503. Next Greater Element II
+
+901. Online Stock Span
+
+556. Next Greater Element III
+
+907. Sum of Subarray Minimums
+
+1019. Next Greater Node in Linked List
+
+Expression Evaluation
+
+224. Basic Calculator
+
+227. Basic Calculator II
+
+772. Basic Calculator III (very tricky)
+
+Stack Using Linked List / Two-Stacks
+
+716. Max Stack
+
+🔥 ADVANCED STACK – LeetCode
+
+Hard-level problems that require deep understanding of stack mechanics.
+
+Hard Monotonic Stack
+
+85. Maximal Rectangle
+
+84. Largest Rectangle in Histogram
+(Most famous stack problem)
+
+42. Trapping Rain Water
+(Can be solved using monotonic stack)
+
+Complex String/Expression Problems
+
+856. Score of Parentheses
+
+726. Number of Atoms
+
+394. Decode String (Nested stack parsing)
+
+1048. Longest String Chain (sometimes stack-based)
+
+Graph + Stack (Topological / DFS Simulation)
+
+Not pure stack but commonly solved with stack.
+
+331. Verify Preorder Serialization of a Binary Tree
+
+456. 132 Pattern
+(Advanced monotonic stack trick)
+
+🎁 BONUS (Good Practice / Related)
+
+739. Daily Temperatures → mastering Next Greater Element
+
+402. Remove K Digits
+
+316. Remove Duplicate Letters
+
+1081. Smallest Subsequence of Distinct Characters

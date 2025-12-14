@@ -1,0 +1,109 @@
+✅ BASIC QUEUE – LeetCode
+
+Perfect for beginners learning FIFO structure.
+
+Queue Fundamentals
+
+232. Implement Queue using Stacks
+
+622. Design Circular Queue
+
+641. Design Circular Deque
+
+Simple Queue Applications
+
+933. Number of Recent Calls
+
+346. Moving Average from Data Stream
+
+225. Implement Stack using Queues (reverse concept)
+
+Easy BFS Using Queue
+
+(BFS is one of the most common queue uses)
+
+102. Binary Tree Level Order Traversal
+
+107. Binary Tree Level Order Traversal II
+
+199. Binary Tree Right Side View
+
+637. Average of Levels in Binary Tree
+
+🔶 INTERMEDIATE QUEUE – LeetCode
+
+These use queue for BFS, sliding window, and monotonic queue.
+
+Queue + BFS (Graphs & Grids)
+
+200. Number of Islands
+
+994. Rotting Oranges
+
+1091. Shortest Path in Binary Matrix
+
+542. 01 Matrix
+
+207. Course Schedule
+
+210. Course Schedule II (Topological sort using queue)
+
+Sliding Window + Monotonic Queue
+
+239. Sliding Window Maximum (classic monotonic deque problem)
+
+862. Shortest Subarray with Sum at Least K
+
+More Queue Designs
+
+621. Task Scheduler
+
+1700. Number of Students Unable to Eat Lunch
+
+🔥 ADVANCED QUEUE – LeetCode
+
+Includes priority queues (heaps), multi-source BFS, and advanced scheduling.
+
+Priority Queue (Min-Heap / Max-Heap)
+
+These are categorized as heap problems, but conceptually part of advanced queue usage:
+
+23. Merge k Sorted Lists
+
+295. Find Median from Data Stream
+
+378. Kth Smallest Element in a Sorted Matrix
+
+480. Sliding Window Median
+
+347. Top K Frequent Elements
+
+373. Find K Pairs with Smallest Sums
+
+502. IPO
+
+871. Minimum Number of Refueling Stops
+
+Hard BFS / Multi-source BFS
+
+815. Bus Routes
+
+1293. Shortest Path in a Grid with Obstacles Elimination
+
+317. Shortest Distance from All Buildings
+
+Queue + Simulation
+
+1425. Constrained Subsequence Sum
+
+1670. Design Front Middle Back Queue
+
+🎁 BONUS (Helpful Adjacent Problems)
+
+Not pure queue but often better solved with BFS or deque:
+
+1438. Longest Continuous Subarray With Absolute Diff ≤ Limit
+
+918. Maximum Sum Circular Subarray
+
+1029. Two City Scheduling
